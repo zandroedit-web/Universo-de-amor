@@ -21,7 +21,7 @@ button{border:1px solid #f59bc3;color:white;background:linear-gradient(100deg,#a
 button:hover{transform:translateY(-2px);filter:brightness(1.13)}
 #enter{min-width:220px}
 .hidden{opacity:0;pointer-events:none;transform:scale(.97)}
-#universe{position:fixed;inset:0;opacity:0;pointer-events:none;transition:opacity 1s}
+#universe{position:fixed;inset:0;z-index:3;opacity:0;pointer-events:none;transition:opacity 1s}
 #universe.active{opacity:1;pointer-events:auto}
 .heading{position:absolute;top:6%;width:100%;text-align:center;font-size:clamp(21px,5vw,32px);text-shadow:0 0 18px #fa4a9d}
 .heading small{display:block;font:10px Arial,sans-serif;letter-spacing:3px;color:#f5a6cc;margin-top:8px}
@@ -51,7 +51,7 @@ button:hover{transform:translateY(-2px);filter:brightness(1.13)}
   <h1>Una Galaxia de<br>Amor para Ti</h1>
   <div class="bunnies">🐰💕🐰</div>
   <div class="sub">ME GUSTAS MI RANITA</div>
-  <button id="enter">ENTRAR A NUESTRO UNIVERSO</button>
+  <button id="enter" type="button" onclick="document.getElementById('intro').classList.add('hidden');document.getElementById('universe').classList.add('active')">ENTRAR A NUESTRO UNIVERSO</button>
  </div>
 </section>
 <section id="universe">
